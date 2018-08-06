@@ -52,4 +52,6 @@ _ executes the COM file passed as a parameter directly from the SD card. This is
 
 Ultimately the COMMAND.COM shell would be patched to allow executing COM files directly from SD card.
 
-Example content for an SD card is available [HERE](https://github.com/charlierobson/sdx-vitamins/blob/master/msdx-sdcard.zip).
+Example content for an SD card is available [HERE](https://github.com/charlierobson/sdx-vitamins/blob/master/msdx-sdcard.zip). Click the 'view raw' or 'download' links.
+
+
