@@ -36,7 +36,7 @@ Any, I think. Happy to be proved wrong.
 
 ## What do I need on my SD card?
 
-You need some .DSK images, and optionally any MSX .COM programs you wish to run.
+You need some .DSK images, and optionally any MSX .COM programs you wish to run. In order to remember what image is currently mounted, a file 'drive-a.txt' is stored in a folder named 'MSDX'. The text file simply contains the name of the last image mounted. The prototype code sometimes fails to create this file if it's not already present. It's a known bug and can be worked around by creating the directory and text file manually.
 
 I have prepared a simple disk image for starters, and I use this as my DEFAULT.DSK. This image boots into MSX-DOS. It contains:
 
@@ -51,3 +51,5 @@ _ executes the COM file passed as a parameter directly from the SD card. This is
 `A> _ CAT`
 
 Ultimately the COMMAND.COM shell would be patched to allow executing COM files directly from SD card.
+
+Example content for an SD card is available HERE.
